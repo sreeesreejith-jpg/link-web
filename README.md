@@ -54,3 +54,4 @@ Simply open `www/index.html` in your browser to use the web version.
 - HTML5, CSS3, JavaScript
 - Capacitor for native Android builds
 - LocalStorage for data persistence
+# link-web
